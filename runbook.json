@@ -1,0 +1,4 @@
+[
+  {"step": 1, "action": "Publish canonical map by content type → tool", "owner": "Program Lead", "tools": ["Confluence", "Notion", "SharePoint"], "rollback": "Revert to prior links", "done_when": "Map live and linked from Home"},
+  {"step": 2, "action": "Ship templates (SPEC, ADR, RUNBOOK)", "owner": "Area Owners", "tools": ["Confluence templates", "Notion DB"], "rollback": "Restore previous templates", "done_when": "New docs use templates"}
+]

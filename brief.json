@@ -1,0 +1,28 @@
+{
+  "situation": "ASSUMPTION: Mixed stack of Notion (team spaces + DBs), Confluence (engineering + PM), and SharePoint (documents and policies). Content is fragmented, search is noisy, and approvals lag. Contributors bypass the wiki and DM subject-matter experts.",
+  "diagnosis": "1) Ownership by person, not area; 2) Draft/publish states unclear; 3) Review SLAs undefined; 4) Search taxonomy misaligned with how teams ask; 5) Duplication across platforms without canonical source.",
+  "top_moves": [
+    "Declare canonical sources by content type: specs/ADRs in Confluence, runbooks in Notion DB, policies in SharePoint",
+    "Introduce page states and 48h review SLA with automation and visible banners",
+    "Create area-based ownership with RACI and 30/60/90 review cadences"
+  ],
+  "risks": [
+    "Approval bottlenecks if reviewers are single-threaded",
+    "Change fatigue if migration and cleanup run in parallel",
+    "Permission fog if groups aren’t mapped to areas"
+  ],
+  "metrics": [
+    "Avg review lead-time (target < 48h)",
+    "% pages with listed owner (target ≥ 95%)",
+    "Search-to-open success on top queries (target ≥ 80%)",
+    "Revisit rate on key pages within 30 days (target > 1.5x)",
+    "Orphan pages in priority areas (target 0)"
+  ],
+  "next_7_days": [
+    "Publish canonical map by content type and tool",
+    "Stand up Notion ‘Runbooks’ DB with states and owners",
+    "Add Confluence templates for SPEC and ADR with naming conventions",
+    "Create SharePoint library with retention labels for policies",
+    "Automate reviewer assignment + 48h SLA alerts"
+  ]
+}

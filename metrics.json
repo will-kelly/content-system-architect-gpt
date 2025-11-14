@@ -1,0 +1,17 @@
+{
+  "leading_indicators": [
+    "Review lead-time (median, p90)",
+    "% drafts older than 7 days",
+    "Automation success rate (alerts sent vs failures)"
+  ],
+  "lagging_indicators": [
+    "Search-to-open success on top 50 queries",
+    "Revisit rate for key pages (30 days)",
+    "Incidents referencing updated runbooks"
+  ],
+  "red_line_alerts": [
+    "Lead-time > 72h for any Area",
+    "> 10% pages without owner",
+    "Stale pages > 90d in any priority Area"
+  ]
+}

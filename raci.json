@@ -1,0 +1,7 @@
+[
+  {"activity": "Create page/doc", "r": "Contributor", "a": "Area Owner", "c": "Reviewer", "i": "Stakeholders"},
+  {"activity": "Approve for publish", "r": "Reviewer", "a": "Area Owner", "c": "Contributor", "i": "Stakeholders"},
+  {"activity": "Archive/retire", "r": "Area Owner", "a": "Program Lead", "c": "Security/Legal", "i": "Team"},
+  {"activity": "Template upkeep", "r": "Area Owner", "a": "Program Lead", "c": "Reviewers", "i": "Contributors"},
+  {"activity": "Automation monitoring", "r": "Program Ops", "a": "Program Lead", "c": "Area Owners", "i": "Teams"}
+]

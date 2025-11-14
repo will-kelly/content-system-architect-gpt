@@ -1,0 +1,26 @@
+{
+  "target_operating_model": "ASSUMPTION: 6–10 squads, each mapped to an Area. Each Area has an Owner group, at least 2 Reviewers, and Contributor pool. Canonical sources: Confluence=specs/ADRs, Notion=runbooks/ops notes, SharePoint=policies/assets. Weekly governance standup reviews red-line metrics.",
+  "information_architecture": [
+    "Home / Start here",
+    "How we work (roles, RACI, states, cadences)",
+    "Areas/:Area (Overview, Specs, Decisions, Runbooks, Roadmap)",
+    "Shared assets (Templates, Components, Glossary)",
+    "Archive (automated)"
+  ],
+  "governance": {
+    "ownership": "By Area, never by individual. Owner group is accountable for accuracy and review cadence.",
+    "states": ["Draft", "In review", "Published", "Deprecated", "Archived"],
+    "cadences": {
+      "runbooks": "30 days or post-incident",
+      "specs": "90 days or release",
+      "ADRs": "Immutable; supersede only",
+      "untouched_90d": "Auto-ping owner, archive in 7d if no response"
+    },
+    "naming": {
+      "SPEC": "<Team>-<Component>-<ShortVerb>-v<major>",
+      "ADR": "ADR-<Area>-<DecisionTopic>-<YYYYMMDD>",
+      "RUNBOOK": "<Service>-<Incident/Task>-v<major>"
+    },
+    "permissions": "Role-based groups only. Area-level permissions mirror Owner/Reviewer/Contributor roles."
+  }
+}
